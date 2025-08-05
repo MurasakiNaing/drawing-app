@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">DrawingApp</string>
+    <string name="brush_icon">brush icon</string>
+    <string name="save_icon">save icon</string>
+    <string name="gallery_icon">gallery icon</string>
+    <string name="undo_icon">undo icon</string>
+    <string name="color_picker_icon">color picker icon</string>
+    <string name="purple_button">Purple button</string>
+    <string name="red_button">Red button</string>
+    <string name="blue_button">Blue button</string>
+    <string name="green_button">Green button</string>
+    <string name="orange_button">Orange button</string>
+    <string name="dialog_yes">Yes</string>
+</resources>
